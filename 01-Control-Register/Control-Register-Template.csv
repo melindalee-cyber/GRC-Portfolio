@@ -1,0 +1,3 @@
+Control_ID,Control_Domain,Control_Title,Control_Description,Framework_Mapping,Control_Owner,Frequency,Automation_Status,Control_Status
+AC-01,Access Control,Quarterly Access Reviews,"User access rights to critical systems are reviewed quarterly by system owners.",SOC 2 CC6.1 / ISO 27001 A.9.2.5,IT Security Manager,Quarterly,Semi-Automated,Active
+CM-01,Change Management,Production Change Approval,"All production changes require peer review, testing, and formal approval prior to deployment.",SOC 2 CC8.1 / ISO 27001 A.12.1.2,Engineering Lead,Per Change,Automated,Active

@@ -1,0 +1,2 @@
+Ticket_ID,Change_Summary,System_Affected,Requested_By,Approved_By,Test_Evidence_Link,Deployment_Date,Status
+CHG-1042,Update TLS cipher suites on load balancer,Production Web App,Alex Rivera,Sarah Chen,https://example.com

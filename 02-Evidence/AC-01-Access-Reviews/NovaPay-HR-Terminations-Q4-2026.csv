@@ -1,0 +1,4 @@
+Employee_ID,Full_Name,Email,Department,Termination_Date,HR_Ticket_ID
+EMP-104,Marcus Vance,mvance@novapay.io,DevOps,2026-10-12,HR-8821
+EMP-119,Priya Patel,ppatel@novapay.io,Backend Engineering,2026-11-01,HR-8904
+EMP-142,Liam O'Connor,loconnor@novapay.io,Product Management,2026-11-14,HR-8955

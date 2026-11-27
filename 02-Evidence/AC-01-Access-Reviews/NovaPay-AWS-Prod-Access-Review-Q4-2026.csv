@@ -1,0 +1,6 @@
+Review_Period,System_Name,User_Name,User_Role,Department,Manager_Reviewer,Review_Decision,Action_Taken,Review_Date
+2026-Q4,AWS Production,schen@novapay.io,Admin,Cloud Infrastructure,David Kim (VP Eng),Approved,Retained Access,2026-11-20
+2026-Q4,AWS Production,erodriguez@novapay.io,Read-Only Auditor,Security & GRC,David Kim (VP Eng),Approved,Retained Access,2026-11-20
+2026-Q4,AWS Production,mvance@novapay.io,Admin,DevOps,David Kim (VP Eng),Revoked - Terminated,Access Removed on 2026-10-12 (Same Day),2026-11-20
+2026-Q4,AWS Production,ppatel@novapay.io,Developer Write,Backend Engineering,David Kim (VP Eng),EXCEPTION - Active in Error,Escalated to IT; Removed 2026-11-20 (19 Days Late),2026-11-20
+2026-Q4,AWS Production,tkim@novapay.io,Database Admin,Data Engineering,David Kim (VP Eng),Approved,Retained Access,2026-11-20

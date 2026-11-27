@@ -1,0 +1,2 @@
+Finding_ID,Control_ID,Finding_Title,Severity,Root_Cause,Remediation_Plan,Action_Owner,Target_Due_Date,Status
+FND-2026-01,AC-01,Delayed AWS IAM Revocation for Terminated Engineer (19-Day SLA Breach),Medium,HRIS (Workday) offboarding webhook failed to trigger AWS Identity Center deprovisioning when contractor converted to FTE prior to exit,1) Immediately revoked access on 2026-11-20. 2) Fix Workday-to-Okta-to-AWS SCIM sync mapping. 3) Implement weekly automated orphan-account script.,IT Infrastructure Lead,2026-12-18,In Progress

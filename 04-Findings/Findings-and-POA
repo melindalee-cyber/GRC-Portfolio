@@ -1,0 +1,2 @@
+Finding_ID,Related_Control_ID,Finding_Title,Severity,Root_Cause,Remediation_Plan,Action_Owner,Target_Due_Date,Status
+FND-001,AC-01,Delayed Revocation of Terminated Contractor,Medium,HR offboarding ticket was not routed to IT queue,Automate offboarding webhook between HRIS and Okta,IT Operations Lead,2026-12-15,In Progress
